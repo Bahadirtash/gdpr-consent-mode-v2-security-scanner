@@ -1,0 +1,14 @@
+{
+  "title": "GDPR Consent Mode v2 & Security Header Scanner Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs",
+      "type": "array",
+      "description": "Websites to audit for Google Consent Mode v2, CMP vendor, and OWASP security headers.",
+      "editor": "stringList",
+      "default": ["https://omni.bahatechsoftware.com"]
+    }
+  }
+}

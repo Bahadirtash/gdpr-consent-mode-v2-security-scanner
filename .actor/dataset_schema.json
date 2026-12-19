@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": { "type": "string", "description": "Scanned website URL" },
+      "securityAndPrivacyScore": { "type": "integer", "description": "0-100 GDPR & HTTP security score" },
+      "consentModeV2Status": { "type": "string", "description": "Google Consent Mode v2 verdict" },
+      "detectedCmpVendor": { "type": "string", "description": "Detected CMP banner platform" },
+      "hasAdUserDataSignal": { "type": "boolean", "description": "ad_user_data signal present" },
+      "hasAdPersonalizationSignal": { "type": "boolean", "description": "ad_personalization signal present" },
+      "hasHsts": { "type": "boolean", "description": "Strict-Transport-Security header" },
+      "hasCsp": { "type": "boolean", "description": "Content-Security-Policy header" },
+      "hasXFrameOptions": { "type": "boolean", "description": "X-Frame-Options header" },
+      "hasXContentTypeOptions": { "type": "boolean", "description": "X-Content-Type-Options header" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Consent Mode v2 & Security Overview",
+      "transformation": {
+        "fields": ["url", "securityAndPrivacyScore", "consentModeV2Status", "detectedCmpVendor", "hasAdUserDataSignal", "hasAdPersonalizationSignal", "hasHsts", "hasCsp"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

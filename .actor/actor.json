@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "name": "gdpr-consent-mode-v2-security-scanner",
+  "title": "Google Consent Mode v2, GDPR CMP & HTTP Security Header Scanner",
+  "description": "100% Pure Rust website auditor detecting Google Ads/GA4 Consent Mode v2 signals (ad_user_data, ad_personalization), CMP banner vendors, and OWASP HTTP security headers.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "webServerSchema": "./openapi.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "output": {
+    "actorOutputSchemaVersion": 1,
+    "title": "GDPR Consent Mode v2 & Security Header Dataset",
+    "properties": {
+      "scans": { "type": "string", "title": "Consent & Security Header Scans", "template": "{{links.apiDefaultDatasetUrl}}/items" }
+    }
+  }
+}
