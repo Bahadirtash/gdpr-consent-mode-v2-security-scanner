@@ -4,6 +4,13 @@ version = "1.0.0"
 edition = "2021"
 description = "100% Pure Rust Google Consent Mode v2, GDPR CMP Banner & OWASP HTTP Security Header Scanner (Apify Actor & MCP Server)"
 license = "MIT"
+repository = "https://github.com/Bahadirtash/gdpr-consent-mode-v2-security-scanner"
+homepage = "https://omni.bahatechsoftware.com/google-consent-v2-fixer.html"
+readme = "README.md"
+categories = ["command-line-utilities", "web-programming"]
+keywords = ["gdpr", "consent-mode", "owasp", "security", "mcp"]
+
+[workspace]
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
