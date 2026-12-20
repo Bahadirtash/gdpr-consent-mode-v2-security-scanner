@@ -55,3 +55,17 @@ Explore full offline EU Cyber Resilience Act SBOM & DLP engines at **[omni.bahat
 ## Inspect & Test Online (Glama MCP Directory)
 
 Inspect exported MCP tool schemas on [Glama MCP Servers](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner) or test JSON-RPC calls with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<!-- BAHATECH-ECOSYSTEM-START -->
+
+## Official Packages, Extensions & Pro License
+
+- **crates.io (100% Pure Rust CLI):** `cargo install gdpr-consent-mode-v2-security-scanner` — [https://crates.io/crates/gdpr-consent-mode-v2-security-scanner](https://crates.io/crates/gdpr-consent-mode-v2-security-scanner)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/gdpr-consent-mode-v2-security-scanner](https://glama.ai/mcp/servers/@Bahadirtash/gdpr-consent-mode-v2-security-scanner)
+- **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/consent-mode-v2-extension/](https://addons.mozilla.org/en-US/firefox/addon/consent-mode-v2-extension/)
+- **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/consentdoctor-gdpr-v2](https://open-vsx.org/extension/bahatech/consentdoctor-gdpr-v2)
+- **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
+- **Interactive Compliance Guide:** [https://omni.bahatechsoftware.com/guides/google-consent-mode-v2-gdpr-audit-guide.html](https://omni.bahatechsoftware.com/guides/google-consent-mode-v2-gdpr-audit-guide.html)
+- **Instant Pro / Master Pass License (Polar.sh — Card / Apple Pay / Google Pay):** [Buy via Polar.sh](https://buy.polar.sh/polar_cl_c31oqV7mkGvLVGdrNDGdKRzjI3rPf2FE3MHw14KlAVG) • [All 15 Suites Storefront](https://omni.bahatechsoftware.com)
+
+<!-- BAHATECH-ECOSYSTEM-END -->
