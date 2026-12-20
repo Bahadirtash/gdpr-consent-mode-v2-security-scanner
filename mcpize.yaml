@@ -1,0 +1,18 @@
+version: 1
+name: gdpr-consent-mode-v2-security-scanner
+description: "100% Rust GDPR Consent Mode v2, CMP and OWASP security headers scanner."
+runtime: container
+build:
+  dockerfile: Dockerfile
+startCommand:
+  type: http
+  command: /usr/local/bin/actor-bin
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0xaDeB173949D1a810C77f4DF1647BdF011eb010de"
+  asset: usdc
+  tools:
+    - name: scan_consent_and_security_headers
+      price: "0.05"
+      description: "Scan a URL for Consent Mode v2, CMP vendor and security headers"
