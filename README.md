@@ -1,5 +1,7 @@
 # 🦀 GDPR Google Consent Mode v2, CMP & HTTP Security Headers Scanner (`100% Rust`)
 
+[![Bahadirtash/gdpr-consent-mode-v2-security-scanner MCP server](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner/badges/score.svg)](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner)
+
 Deterministic **100% Pure Rust** EU GDPR / ePrivacy **Google Consent Mode v2**, Consent Management Platform (CMP), pre-consent tracker risk, and OWASP HTTP Security Header auditor + **Standby MCP Server (`/mcp`)**.
 
 ## Built For Digital Marketing Agencies, DPOs & DevSecOps
@@ -23,3 +25,9 @@ Google requires **Consent Mode v2** (`ad_user_data`, `ad_personalization`, `ad_s
 
 ## Enterprise EU CRA & Cybersecurity Suite
 Explore full offline EU Cyber Resilience Act SBOM & DLP engines at **[omni.bahatechsoftware.com](https://omni.bahatechsoftware.com/)**.
+
+---
+
+## Inspect & Test Online (Glama MCP Directory)
+
+Inspect exported MCP tool schemas on [Glama MCP Servers](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner) or test JSON-RPC calls with [MCP Inspector](https://glama.ai/mcp/inspector).
