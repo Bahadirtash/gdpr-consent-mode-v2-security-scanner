@@ -1,0 +1,44 @@
+name: "BahaTech GDPR Consent Mode v2 & OWASP Scanner"
+description: "Scan URLs for Google Consent Mode v2 signals, CMP banners, and OWASP security headers in 100% pure Rust."
+author: "BahaTech Software LLC"
+branding:
+  icon: "lock"
+  color: "purple"
+inputs:
+  target_url:
+    description: "Public HTTPS URL to scan for GDPR Consent Mode v2 & OWASP headers"
+    required: true
+    default: "https://omni.bahatechsoftware.com"
+runs:
+  using: "composite"
+  steps:
+    - name: Build & Run Rust GDPR/OWASP Scanner
+      shell: bash
+      env:
+        TARGET_URL: ${{ inputs.target_url }}
+        PORT: "18083"
+      run: |
+        set -euo pipefail
+        cargo build --release --manifest-path "${{ github.action_path }}/Cargo.toml"
+        BIN="${{ github.action_path }}/target/release/gdpr-consent-mode-v2-security-scanner"
+        "${BIN}" >/tmp/bt_action.log 2>&1 &
+        PID=$!
+        trap 'kill "$PID" 2>/dev/null || true' EXIT
+        for _ in $(seq 1 30); do
+          if curl -fsS "http://127.0.0.1:${PORT}/health" >/dev/null 2>&1; then break; fi
+          sleep 0.2
+        done
+        PAYLOAD=$(jq -n --arg url "$TARGET_URL" \
+          '{jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"scan_consent_and_security_headers",arguments:{url:$url}}}')
+        RES=$(curl -fsS -H "Content-Type: application/json" -d "$PAYLOAD" "http://127.0.0.1:${PORT}/mcp")
+        echo "$RES"
+        {
+          echo "## BahaTech GDPR Consent Mode v2 & OWASP Security Headers"
+          echo "- **Target URL:** ${TARGET_URL}"
+          echo '```json'
+          echo "$RES" | jq -r '.result.content[0].text // .'
+          echo '```'
+          echo ""
+          echo "---"
+          echo "🚀 **Enterprise Upgrade:** [ConsentDoctor v2 Debugger + <4KB Banner ($149 Lifetime)](https://omni.bahatechsoftware.com/google-consent-v2-fixer.html) | [Apify Cloud API](https://apify.com/bahatech/gdpr-consent-mode-v2-security-scanner) | [x402 Base USDC API](https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app)"
+        } >> "$GITHUB_STEP_SUMMARY"

@@ -1,5 +1,29 @@
 # 🦀 GDPR Google Consent Mode v2, CMP & HTTP Security Headers Scanner (`100% Rust`)
 
+<!-- BAHATECH-MULTI-CHANNEL-START -->
+## Enterprise Offline License, Cloud API & AI Agent Endpoint
+
+- **Full Offline Lifetime License (`$0/mo`, zero cloud upload):** [ConsentDoctor v2 — Google Consent Mode v2 Debugger & <4KB Banner — $149](https://omni.bahatechsoftware.com/google-consent-v2-fixer.html)  
+  *Need all 14 compliance & cybersecurity suites + Chrome MV3 Extensions?* [Omni All-14 Master Pass — $499](https://omni.bahatechsoftware.com/#bundle)
+- **Hosted Cloud API (Pay-Per-Event, zero setup):** [Apify Store — `bahatech/gdpr-consent-mode-v2-security-scanner`](https://apify.com/bahatech/gdpr-consent-mode-v2-security-scanner)
+- **AI Agent Pay-Per-Call (`x402` v2 Base Mainnet USDC, PayAI Bazaar indexed):** [`https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app`](https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app)
+
+### Run as a CI/CD GitHub Action (`$0`)
+```yaml
+name: Compliance Check
+on: [push, pull_request]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Bahadirtash/gdpr-consent-mode-v2-security-scanner@v1
+        with:
+          target_url: "https://example.com"
+```
+
+<!-- BAHATECH-MULTI-CHANNEL-END -->
+
 [![Bahadirtash/gdpr-consent-mode-v2-security-scanner MCP server](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner/badges/score.svg)](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner)
 
 Deterministic **100% Pure Rust** EU GDPR / ePrivacy **Google Consent Mode v2**, Consent Management Platform (CMP), pre-consent tracker risk, and OWASP HTTP Security Header auditor + **Standby MCP Server (`/mcp`)**.
