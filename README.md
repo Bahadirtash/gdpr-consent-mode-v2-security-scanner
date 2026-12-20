@@ -61,7 +61,7 @@ Inspect exported MCP tool schemas on [Glama MCP Servers](https://glama.ai/mcp/se
 ## Official Packages, Extensions & Pro License
 
 - **crates.io (100% Pure Rust CLI):** `cargo install gdpr-consent-mode-v2-security-scanner` — [https://crates.io/crates/gdpr-consent-mode-v2-security-scanner](https://crates.io/crates/gdpr-consent-mode-v2-security-scanner)
-- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/gdpr-consent-mode-v2-security-scanner](https://glama.ai/mcp/servers/@Bahadirtash/gdpr-consent-mode-v2-security-scanner)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner](https://glama.ai/mcp/servers/Bahadirtash/gdpr-consent-mode-v2-security-scanner)
 - **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/consent-mode-v2-extension/](https://addons.mozilla.org/en-US/firefox/addon/consent-mode-v2-extension/)
 - **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/consentdoctor-gdpr-v2](https://open-vsx.org/extension/bahatech/consentdoctor-gdpr-v2)
 - **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
